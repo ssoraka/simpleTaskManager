@@ -1,0 +1,7 @@
+spring:
+  flyway:
+    enabled: true
+    locations: classpath:db/migrations
+  jdbc:
+    template:
+      fetch-size: 100
